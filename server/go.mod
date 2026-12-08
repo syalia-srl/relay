@@ -3,7 +3,7 @@ module github.com/syalia-srl/relay/server
 go 1.27
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	modernc.org/sqlite v1.62.0
 )
 
